@@ -14,8 +14,8 @@ public struct AoCLib {
 		return input
 	}
 	
-	public static func loadInputLines(fromFile fileUrl: URL) throws -> [String.SubSequence] {
-		return try loadInput(fromFile: fileUrl).split(separator: "\n")
+	public static func loadInputLines(fromFile fileUrl: URL) throws -> [String] {
+		return try loadInput(fromFile: fileUrl).split(separator: "\n").map { String($0) }
 	}
 	
 	public enum Error: Swift.Error {
